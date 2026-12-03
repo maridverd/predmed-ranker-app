@@ -1,0 +1,7 @@
+streamlit>=1.64   # testado com 1.64; width="stretch" não existe em versões antigas
+pandas
+numpy
+torch
+transformers
+sentence-transformers
+openai
